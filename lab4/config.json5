@@ -1,0 +1,25 @@
+{
+    input: {
+        path: "lab4/data/input/DepthMap_2.dat"
+    },
+    output: {
+        format: ".obj", // [".vrml", ".obj", ".ply"]
+        path: "lab4/data/output/DepthMap_2",
+    },
+    reflection_model: "torrance_sparrow", // ["lambert", "blinn_phong", "torrance_sparrow"]
+    light_direction: {
+        x: 125.0, // 125.0
+        y: 0.0, // 0.0
+        z: 0.0, //0.0
+    },
+    camera_position: {
+        x: 0.0,
+        y: 150.0,
+        z: 100.0,
+    },
+    object_color: {
+        R: 1.0,
+        G: 0.5,
+        B: 0.0,
+    },
+}
